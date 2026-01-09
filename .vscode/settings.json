@@ -1,0 +1,16 @@
+{
+  "typescript.preferences.autoImportFileExcludePatterns": [
+    "k6",
+    "k6/**"
+  ],
+  "typescript.suggest.paths": true,
+  "typescript.preferences.includePackageJsonAutoImports": "auto",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  "files.exclude": {
+    "dist/": true,
+    "node_modules/": true
+  }
+}
